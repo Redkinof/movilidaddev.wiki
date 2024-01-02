@@ -158,7 +158,8 @@ bench init frappe-bench --frappe-branch version-15 --python python3.11
 ```
 ### Otorgue los permisos adecuados al usuario para poder usar Frappe Framework
 ```sh
-sudo chmod -R o+rx /home/NombreDelUsuario
+sudo chmod -R o+rx /home/NombreDelUsuario/NombreDelBench 
+## Por cada bench que se instale en el dispositivo se le deberán otorgar los permisos anteriores a su dirección 
 ```
 ### Inicie frappe bench
 ```sh
