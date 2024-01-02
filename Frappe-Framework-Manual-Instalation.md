@@ -69,7 +69,10 @@ sudo mysql_secure_installation
 ```
 ### MySQL database development files
 ```sh
-sudo apt-get install libmysqlclient-dev
+## Paquete depreciado
+#sudo apt-get install libmysqlclient-dev#
+## Paquete equivalente
+sudo apt-get install libmariadb-dev
 
 ```
 ### Editar la configuracion de mariadb
