@@ -2,6 +2,13 @@
 
 Instalación manual de frappe framework paso a paso en un sistema Debian 12
 
+### Permisos de sudo al usuario local si no se han asignado 
+```sh
+$ su - root
+
+# usermod -aG sudo NombreDelUsuario
+# reboot
+```
 ### Actualizar apt
 
 ```sh
