@@ -12,5 +12,5 @@ bench restart
 ### Comando para salir de produccion y entrar a desarrollo
 ```sh
 cd frappe-bench
-bench disable-production
+sudo bench disable-production
 ```
