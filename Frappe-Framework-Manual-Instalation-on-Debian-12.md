@@ -146,6 +146,11 @@ sudo apt-get install xvfb libfontconfig wkhtmltopdf
 ```sh
 sudo mv /usr/lib/python3.11/EXTERNALLY-MANAGED /usr/lib/python3.11/EXTERNALLY-MANAGED.old
 ```
+### En caso de no tener instalado cron
+```sh
+sudo apt-get update    
+sudo apt-get install cron
+```
 ### Instala frappe-bench
 ```sh
 sudo -H pip3 install frappe-bench
