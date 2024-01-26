@@ -34,7 +34,7 @@ sudo ufw status verbose
 ```sh
 ssh <username> @<Server-IPAddress>
 ```
-### Installing Htop
+## Instalacion de Htop
 ```sh
 sudo apt-get install htop
 ```
