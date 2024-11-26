@@ -1,4 +1,4 @@
-#Primeros pasos Backup
+# Primeros pasos Backup
 Los sitios en Frappe Framework permiten crear _backup_ con la información de este sitio, además contiene archivos privados, públicos y la información de la base de datos, para realizar este _backup_ se ejecuta el siguiente comando dentro de la _bench_ donde se encuentre el sitio
 ```
 bench --site {site} backup --with-files
@@ -16,7 +16,8 @@ simovi-files.tar
 simovi-private-files.tar
 ```
 
-#Descomprimir archivos tar y gz
+# Descomprimir archivos tar y gz
 
 
-#Restore del sitio
+
+# Restore del sitio
