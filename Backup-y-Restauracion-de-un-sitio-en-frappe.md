@@ -27,5 +27,9 @@ tar xvf {FILES BACKUP.tar}
 El restore del sitio comienza desde el _bench_ a donde restauraremos el sitio, este sitio ya debe de haberse creado con el comando `bench new-site {site}` es entonces que luego de tener los archivos ya descargados en la ruta local ejecutaremos el siguiente comando para restaurar la información ya respaldada al sitio.
 
 ```
-bench --site {sitename} --force restore {Ruta al archivo database.sql{ --with-private-files {Ruta al archivo de archivos privados} --with-public-files {Ruta al archivo de archivos publicos}
+bench --site {sitename} --force restore {Ruta al archivo database.sql} --with-private-files {Ruta al archivo de archivos privados} --with-public-files {Ruta al archivo de archivos publicos}
 ```
+* `{sitename}` - El nombre del sitio en uso del cual quieres restaurar la información.
+* `{Ruta al archivo database.sql}` - Ruta del archivo backup de la base de datos descargada. Comúnmente con terminación `...-database.sql.gz`
+* `{Ruta al archivo de archivos privados}` - Ruta del archivo de archivos privados del sitio descargado. Comúnmente con terminación `...-database.sql.gz` `...-private-files.tar`
+* `{Ruta al archivo de archivos publicos}` - Ruta del archivo de archivos público del sitio descargado. Comúnmente con terminación `...-files.tar`
