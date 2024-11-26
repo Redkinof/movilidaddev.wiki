@@ -19,13 +19,13 @@ simovi-private-files.tar
 # Descomprimir archivos tar y gz
 Para descomprimir archivos _tar_ y _gz_ se utilizan los siguientes comandos
 ```
-gunzip [DATABASE BACKUP FILE.sql.gz]
-tar xvf [FILES BACKUP.tar]
+gunzip {DATABASE BACKUP FILE.sql.gz}
+tar xvf {FILES BACKUP.tar}
 ```
 
 # Restore del sitio
 El restore del sitio comienza desde el _bench_ a donde restauraremos el sitio, este sitio ya debe de haberse creado con el comando `bench new-site {site}` es entonces que luego de tener los archivos ya descargados en la ruta local ejecutaremos el siguiente comando para restaurar la información ya respaldada al sitio.
 
 ```
-bench --site [sitename] --force restore [Ruta al archivo database.sql] --with-private-files [Ruta al archivo de archivos privados] --with-public-files [Ruta al archivo de archivos publicos]
+bench --site {sitename} --force restore {Ruta al archivo database.sql{ --with-private-files {Ruta al archivo de archivos privados} --with-public-files {Ruta al archivo de archivos publicos}
 ```
