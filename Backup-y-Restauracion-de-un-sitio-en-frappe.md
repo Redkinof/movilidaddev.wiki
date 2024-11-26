@@ -17,7 +17,10 @@ simovi-private-files.tar
 ```
 
 # Descomprimir archivos tar y gz
-
-
+Para descomprimir archivos _tar_ y _gz_ se utilizan los siguientes comandos
+```
+gunzip [DATABASE BACKUP FILE.sql.gz]
+tar xvf [FILES BACKUP.tar]
+```
 
 # Restore del sitio
