@@ -33,3 +33,6 @@ bench --site {sitename} --force restore {Ruta al archivo database.sql} --with-pr
 * `{Ruta al archivo database.sql}` - Ruta del archivo backup de la base de datos descargada. Comúnmente con terminación `...-database.sql.gz`
 * `{Ruta al archivo de archivos privados}` - Ruta del archivo de archivos privados del sitio descargado. Comúnmente con terminación `...-database.sql.gz` `...-private-files.tar`
 * `{Ruta al archivo de archivos publicos}` - Ruta del archivo de archivos público del sitio descargado. Comúnmente con terminación `...-files.tar`
+
+# Actualizacion de Doctype
+Para poder actualizar el doctype de semovinay es importante contar con la cuenta de InformaticaSEMOVI de github, ya que es esencial tener el token de seguridad para acceder a esta cuenta, dentro de la ruta de git al doctype semovinay se especifica este token de acceso, permitiendo asi la actualizacion del doctype `https://<token>@github.com/dgsiDevPaula/SEMOVINAY.git` dentro de la maquina virtual colocaremos la nueva ruta con el token de acceso con el comando `git remote set-url <upstream u origin> <url>`
