@@ -36,3 +36,5 @@ bench --site {sitename} --force restore {Ruta al archivo database.sql} --with-pr
 
 # Actualizacion de Doctype
 Para poder actualizar el doctype de semovinay es importante contar con la cuenta de InformaticaSEMOVI de github, ya que es esencial tener el token de seguridad para acceder a esta cuenta, dentro de la ruta de git al doctype semovinay se especifica este token de acceso, permitiendo asi la actualizacion del doctype `https://<token>@github.com/dgsiDevPaula/SEMOVINAY.git` dentro de la maquina virtual colocaremos la nueva ruta con el token de acceso con el comando `git remote set-url <upstream u origin> <url>`
+
+Para clonar la aplicacion directamente se puede usar el comando `bench get-app --branch develop https://<token>@github.com/dgsiDevPaula/SEMOVINAY.git`
